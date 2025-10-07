@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Api</name>
+    </assembly>
+    <members>
+        <member name="M:Api.Controllers.PedidosController.Post(Core.Pedido)">
+            <summary>
+            Cria um novo pedido e calcula o valor do frete com base na modalidade e peso/distância.
+            </summary>
+            <param name="pedido">Os dados do pedido a ser criado.</param>
+            <returns>O pedido recém-criado, incluindo o ID e o ValorFrete calculado.</returns>
+            <response code="201">Retorna o novo item criado.</response>
+            <response code="400">Caso tenha erro nos dados enviados.</response>
+        </member>
+        <member name="M:Api.Controllers.PedidosController.GetAll">
+            <summary>
+            Valida todos os fretes criados até o momento.
+            </summary>
+            <param name="pedido">Todos os pedidos devem retornar</param>
+            <response code="201">Retorna todos os pedidos criados</response>
+            <response code="400">Houve problema com a requisição</response>
+        </member>
+        <member name="M:Api.Controllers.PedidosController.GetById(System.Guid)">
+            <summary>
+            Valida um pedido de frete criados até o momento com base no ID do mesmo.
+            </summary>
+            <param name="pedido">ID do pedido a ser retornado.</param>
+            <response code="201">Retorna o pedido desejado</response>
+            <response code="400">Houve problema com a requisição</response>
+        </member>
+        <member name="M:Api.Controllers.PedidosController.Put(System.Guid,Core.Pedido)">
+            <summary>
+            Atualiza o valor do frete com base no peso/distância.
+            </summary>
+            <param name="pedido">Os dados do pedido a ser criado.</param>
+            <returns>O pedido recém-criado, incluindo o ID e o ValorFrete calculado.</returns>
+            <response code="201">Retorna o novo item criado.</response>
+            <response code="400">Se a modalidade ou os valores de entrada forem inválidos.</response>
+        </member>
+        <member name="M:Api.Controllers.PedidosController.Delete(System.Guid)">
+            <summary>
+            Cria um novo pedido e calcula o valor do frete com base na modalidade e peso/distância.
+            </summary>
+            <param name="pedido">Os dados do pedido a ser criado.</param>
+            <returns>O pedido recém-criado, incluindo o ID e o ValorFrete calculado.</returns>
+            <response code="201">Retorna o novo item criado.</response>
+            <response code="400">Se a modalidade ou os valores de entrada forem inválidos.</response>
+        </member>
+    </members>
+</doc>

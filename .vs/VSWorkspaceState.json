@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\Api",
+    "\\src\\Api\\Controllers",
+    "\\src\\Core",
+    "\\tests",
+    "\\tests\\Core.Tests"
+  ],
+  "SelectedNode": "\\src\\Api\\Controllers\\PedidosController.cs",
+  "PreviewInSolutionExplorer": false
+}
